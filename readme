@@ -1,0 +1,43 @@
+Step 1: Download the Datasets
+
+        Download the following datasets:
+
+        Dataset 1: https://www.kaggle.com/datasets/akshat103/e-waste-image-dataset 
+
+        Dataset 2: https://www.kaggle.com/datasets/kaustubh2402/ewaste-dataset
+
+        Dataset 3: https://www.kaggle.com/code/kerneler/starter-e-waste-dataset-93b07fb8-a/input
+
+Step 2: Preprocess the Data
+
+        Before using the datasets, ensure they are properly preprocessed.
+
+Step 3: Open the Python Application
+
+        Navigate to the project folder named:
+        final_code
+
+Step 4: Open the Required Folder
+
+        Open the final_code folder
+
+        Then navigate to the appropriate subfolder (e.g., final_code_1 if training with Dataset 1)
+
+        Open the file: train.py
+
+Step 5: Load the Dataset
+
+        When prompted:
+
+        Enter the full path to the dataset (e.g., the image dataset folder)
+
+Step 6: Run the Application
+
+        Execute the script to start training.
+
+Step 7: View the Output
+
+        After execution, the model will display performance metrics such as: Accuracy, Precision, Recall, F1-Score, Specificity, MCC, FPR, FNR
+
+        The best-performing model will be saved in the checkpoints folder in the current directory.
+
